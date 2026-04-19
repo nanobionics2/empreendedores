@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For Innovators & Entrepreneurs — Índice Geral</title>
+<style>
+:root{
+  --bg:#0b0c0f;
+  --hero:#111318;
+  --panel:#151821;
+  --card:#181c26;
+  --text:#f4f6fb;
+  --muted:#b7bfce;
+  --accent:#f5c84c;
+  --accent-2:#26d0ee;
+  --whatsapp:#25d366;
+  --email:#3b82f6;
+  --border:rgba(255,255,255,.09);
+  --shadow:rgba(245,200,76,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI",Tahoma,Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.65;
+  background:
+    radial-gradient(1100px 700px at 90% -10%, rgba(245,200,76,.10), transparent 60%),
+    radial-gradient(900px 600px at -10% 20%, rgba(38,208,238,.10), transparent 60%),
+    linear-gradient(180deg,#0a0b0e 0%, #0c0f14 100%);
+}
+a{color:inherit}
+header{
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(180deg, rgba(17,19,24,.98) 0%, rgba(17,19,24,.92) 55%, rgba(17,19,24,.55) 100%);
+  padding:58px 18px 28px;
+  text-align:center;
+  border-bottom:1px solid rgba(255,255,255,.05);
+}
+.hero-glow{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(600px 220px at 50% 0%, rgba(245,200,76,.10), transparent 60%);
+}
+.badge{
+  display:inline-block;
+  padding:7px 14px;
+  border-radius:999px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#091018;
+  font-weight:900;
+  font-size:12px;
+  letter-spacing:.4px;
+  box-shadow:0 10px 30px var(--shadow);
+}
+h1{
+  margin:18px auto 10px;
+  max-width:1080px;
+  font-size:42px;
+  line-height:1.12;
+  letter-spacing:-.5px;
+}
+.subtitle{
+  color:var(--muted);
+  max-width:980px;
+  margin:10px auto 18px;
+  font-size:18px;
+}
+.hero-note{
+  max-width:900px;
+  margin:0 auto 22px;
+  color:#dfe5f2;
+  font-size:15px;
+}
+.top-actions{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  font-weight:800;
+  font-size:14px;
+  padding:11px 16px;
+  border-radius:12px;
+  border:1px solid transparent;
+  transition:.22s ease;
+  box-shadow:0 8px 22px rgba(0,0,0,.14);
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#081018;
+}
+.btn-ghost{
+  background:rgba(255,255,255,.04);
+  border-color:rgba(255,255,255,.14);
+  color:#f4f6fb;
+}
+.btn-whats{
+  background:var(--whatsapp);
+  color:#07210f;
+}
+.btn-mail{
+  background:var(--email);
+  color:#081422;
+}
+
+.wrap{
+  max-width:1240px;
+  margin:28px auto 64px;
+  padding:0 18px;
+}
+.section{
+  background:linear-gradient(180deg, rgba(21,24,33,.92), rgba(18,21,29,.94));
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:24px 18px;
+  margin:18px 0;
+  box-shadow:0 14px 36px var(--shadow);
+}
+.section-head{
+  margin-bottom:14px;
+}
+.section h2{
+  margin:0 0 8px;
+  font-size:26px;
+  color:var(--accent);
+  letter-spacing:-.2px;
+}
+.section p{
+  margin:0;
+  color:var(--muted);
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:18px;
+}
+@media (max-width:1000px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  h1{font-size:34px}
+}
+@media (max-width:640px){
+  .grid{grid-template-columns:1fr}
+  h1{font-size:28px}
+  .subtitle{font-size:16px}
+}
+.card{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(180deg, rgba(25,28,38,.98), rgba(21,24,33,.98));
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:16px;
+  padding:18px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  min-height:235px;
+}
+.card::after{
+  content:"";
+  position:absolute;
+  inset:auto -30px 0 -30px;
+  height:5px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  opacity:.38;
+}
+.card h3{
+  margin:0;
+  font-size:21px;
+  line-height:1.25;
+}
+.card p{
+  margin:0;
+  color:#e6ebf7;
+}
+.tags{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:2px;
+}
+.tag{
+  font-size:12px;
+  padding:4px 9px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,.14);
+  color:#dfe5f2;
+  background:rgba(255,255,255,.04);
+}
+.actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:auto;
+  padding-top:8px;
+}
+.manifesto{
+  margin-top:18px;
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:14px;
+  padding:15px;
+  color:#dde4f2;
+}
+footer{
+  text-align:center;
+  color:#aeb7c8;
+  font-size:14px;
+  padding:12px 18px 42px;
+}
+strong.accent{color:var(--accent)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hero-glow"></div>
+  <span class="badge">FOR INNOVATORS & ENTREPRENEURS • Índice Geral</span>
+  <h1>Ciência, tecnologia e negócios para criar <span class="accent">novos mercados</span></h1>
+  <p class="subtitle">
+    Plataforma para <strong>empresários e empreendedores inovadores</strong> construírem produtos,
+    sistemas, tecnologias e modelos de negócio com visão de mercado, propriedade intelectual e potencial de escala.
+  </p>
+  <p class="hero-note">
+    Não é uma plataforma para manter o status quo. É uma estrutura para quem quer combinar conhecimento técnico,
+    ruptura estratégica e geração real de valor.
+  </p>
+  <div class="top-actions">
+    <a class="btn btn-primary" href="investimento.html">Ver Investimentos</a>
+    <a class="btn btn-ghost" href="index_medicina.html">Ver Índice de Medicina</a>
+    <a class="btn btn-whats" target="_blank" href="https://wa.me/5591980144854">WhatsApp</a>
+    <a class="btn btn-mail" target="_blank" href="mailto:nexialbusiness@proton.me">E-mail</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Tecnologias & Trilhas Transversais</h2>
+      <p>Disciplinas-base aplicáveis à saúde, agro, indústria, serviços, direito, infraestrutura e governo.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Biotecnologia For Innovators & Entrepreneurs</h3>
+        <p>Aplicações humanas, agro e ambientais com foco em produto, propriedade intelectual e construção de mercado.</p>
+        <div class="tags">
+          <span class="tag">Modelos</span>
+          <span class="tag">Moats</span>
+          <span class="tag">IP</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="biotecnologia%20for%20inventor.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Ciência da Computação For Innovators & Entrepreneurs</h3>
+        <p>IA, sistemas distribuídos, software e automação conectando tecnologia avançada a negócios reais.</p>
+        <div class="tags">
+          <span class="tag">IA & Robótica</span>
+          <span class="tag">Mercado</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="computacao%20for%20inventors.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Direito For Innovators & Entrepreneurs</h3>
+        <p>Anti-Contenda, Neurodireito, prova digital, plataformas jurídicas e estruturas institucionais de nova geração.</p>
+        <div class="tags">
+          <span class="tag">ODR</span>
+          <span class="tag">LGPD</span>
+          <span class="tag">Prova Digital</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="for-inventors-direito.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+          <a class="btn btn-whats" target="_blank" href="https://wa.me/5591980144854">WhatsApp</a>
+          <a class="btn btn-mail" target="_blank" href="mailto:nexialbusiness@proton.me">E-mail</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Ciência Ambiental For Innovators & Entrepreneurs</h3>
+        <p>Ambientes saudáveis, energia, água, biossegurança, monitoramento inteligente e oportunidades de mercado.</p>
+        <div class="tags">
+          <span class="tag">Sustentabilidade</span>
+          <span class="tag">Operações</span>
+          <span class="tag">IoT</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="for-inventors-ambiental.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+          <a class="btn btn-whats" target="_blank" href="https://wa.me/5591980144854">WhatsApp</a>
+          <a class="btn btn-mail" target="_blank" href="mailto:nexialbusiness@proton.me">E-mail</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>IA For Innovators & Entrepreneurs</h3>
+        <p>Arquiteturas, agentes, visão computacional e NLP voltados à geração de valor, produtividade e novos negócios.</p>
+        <div class="tags">
+          <span class="tag">Foundation</span>
+          <span class="tag">Agentes</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="ia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Estado Online For Innovators & Entrepreneurs</h3>
+        <p>O maior negócio do século: novas arquiteturas institucionais, governança digital e ruptura civilizacional.</p>
+        <div class="tags">
+          <span class="tag">Novos Negócios</span>
+          <span class="tag">Moats</span>
+          <span class="tag">Ruptura Civilizacional</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="estado online.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+          <a class="btn btn-whats" target="_blank" href="https://wa.me/5591980144854">WhatsApp</a>
+          <a class="btn btn-mail" target="_blank" href="mailto:nexialbusiness@proton.me">E-mail</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Robótica For Innovators & Entrepreneurs</h3>
+        <p>Robôs, automação e controle para saúde, agro, indústria, logística e autonomia operacional.</p>
+        <div class="tags">
+          <span class="tag">Hardware</span>
+          <span class="tag">Autonomia</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="Rob%C3%B3tica.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Engenharia Mecânica For Innovators & Entrepreneurs</h3>
+        <p>Produto físico, fabricação, mecanismos, materiais avançados e integração com negócios de base tecnológica.</p>
+        <div class="tags">
+          <span class="tag">Projeto</span>
+          <span class="tag">Fabricação</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="engenharia%20mecanica.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Engenharia do Trabalho For Innovators & Entrepreneurs</h3>
+        <p>Segurança, ergonomia, inteligência operacional e prevenção preditiva em ambientes de alta performance.</p>
+        <div class="tags">
+          <span class="tag">Safety</span>
+          <span class="tag">Ergo</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="Engenharia_trabalho.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Habitação & Interiores For Innovators & Entrepreneurs</h3>
+        <p>Busca por rupturas em conceito, design, modularidade, experiência e novos modelos de negócio.</p>
+        <div class="tags">
+          <span class="tag">Novos Negócios</span>
+          <span class="tag">Moats</span>
+          <span class="tag">Inovações</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="for-inventors-habitacao.html">Em Breve</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Agronomia For Innovators & Entrepreneurs</h3>
+        <p>Biotech, materiais, automação, robótica aplicada e produção vegetal orientada à inovação e escala.</p>
+        <div class="tags">
+          <span class="tag">AgTech</span>
+          <span class="tag">Bio</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="agronomia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="investimento.html">Investimento</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="manifesto">
+      <strong class="accent">For Innovators & Entrepreneurs</strong> não existe para apenas “melhorar o que já existe”.
+      A proposta é criar <strong>novos modelos, novos produtos, novos sistemas e novos mercados</strong>,
+      com linguagem acessível e visão estratégica para pessoas com ambição intelectual e econômica.
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Medicina — Cursos já publicados</h2>
+      <p>Cursos conectados às suas páginas atuais, agora sob uma linguagem mais ampla para empresários e empreendedores inovadores.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Clínica Médica For Innovators & Entrepreneurs</h3>
+        <p>Integração de tecnologias, raciocínio clínico, gestão e construção de novos modelos em saúde.</p>
+        <div class="tags">
+          <span class="tag">Modelos</span>
+          <span class="tag">IA</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="cl%C3%ADnica%20m%C3%A9dica.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="cl%C3%ADnica%20m%C3%A9dica.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Cardiologia For Innovators & Entrepreneurs</h3>
+        <p>IA diagnóstica, materiais, dispositivos e economia das doenças aplicadas à cardiologia.</p>
+        <div class="tags">
+          <span class="tag">IA</span>
+          <span class="tag">Materiais</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="cardiologia for inventors.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="cardiologia%20for%20inventors.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Dermatologia & Estética For Innovators & Entrepreneurs</h3>
+        <p>Biotech, dispositivos, imagem, novos serviços e oportunidades em mercados de alto valor.</p>
+        <div class="tags">
+          <span class="tag">Biotech</span>
+          <span class="tag">Imagem</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="dermatologia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="dermatologia.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Geriatria For Innovators & Entrepreneurs</h3>
+        <p>Longevidade, assistive tech, autonomia e modelos domiciliares com forte potencial de mercado.</p>
+        <div class="tags">
+          <span class="tag">Assistive</span>
+          <span class="tag">Home</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="Geriatria%20For%20Inventors.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="Geriatria%20For%20Inventors.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Medicina do Esporte For Innovators & Entrepreneurs</h3>
+        <p>Biomecânica, wearables, performance, prevenção e soluções tecnológicas aplicadas ao movimento humano.</p>
+        <div class="tags">
+          <span class="tag">Wearables</span>
+          <span class="tag">Biomecânica</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="medicina_esportiva.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="medicina_esportiva.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Medicina do Trabalho For Innovators & Entrepreneurs</h3>
+        <p>Segurança ocupacional, inteligência preditiva, ergonomia e novos modelos para ambientes produtivos.</p>
+        <div class="tags">
+          <span class="tag">Segurança</span>
+          <span class="tag">IA</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="medicina_trabalho.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="medicina_trabalho.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Neurologia & Neurocirurgia For Innovators & Entrepreneurs</h3>
+        <p>Interfaces, neurotecnologias, dispositivos e novas fronteiras clínicas com forte densidade tecnológica.</p>
+        <div class="tags">
+          <span class="tag">Neuro</span>
+          <span class="tag">Devices</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="Neurologia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="Neurologia.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Oncologia For Innovators & Entrepreneurs</h3>
+        <p>Planejamento com IA, biomateriais, drug delivery e novos sistemas para diagnóstico e tratamento.</p>
+        <div class="tags">
+          <span class="tag">IA</span>
+          <span class="tag">Bio</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="Oncologia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="Oncologia.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Ortopedia For Innovators & Entrepreneurs</h3>
+        <p>Materiais avançados, biomecânica, reabilitação, dispositivos e robótica aplicada ao sistema músculo-esquelético.</p>
+        <div class="tags">
+          <span class="tag">Materiais</span>
+          <span class="tag">Robótica</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="ortopedia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="ortopedia.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Pediatria For Innovators & Entrepreneurs</h3>
+        <p>Prevenção, devices lúdicos, monitoramento inteligente e soluções orientadas à experiência infantil.</p>
+        <div class="tags">
+          <span class="tag">Devices</span>
+          <span class="tag">UX</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="pediatria.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="pediatria.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Reumatologia For Innovators & Entrepreneurs</h3>
+        <p>IA de imagem, biomarcadores, dispositivos e novos modelos de cuidado para doenças crônicas e inflamatórias.</p>
+        <div class="tags">
+          <span class="tag">IA</span>
+          <span class="tag">Bio</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="reumatologia.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="reumatologia.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Saúde Pública For Innovators & Entrepreneurs</h3>
+        <p>Interoperabilidade, vigilância inteligente, gestão populacional e novos modelos escaláveis em saúde coletiva.</p>
+        <div class="tags">
+          <span class="tag">Data</span>
+          <span class="tag">Vigilância</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="sa%C3%BAde_p%C3%BAblica.html">Saiba Mais</a>
+          <a class="btn btn-ghost" href="sa%C3%BAde_p%C3%BAblica.html#investimento">Investimento</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2025 For Innovators & Entrepreneurs. Todos os direitos reservados.</footer>
+
+</body>
+</html>
